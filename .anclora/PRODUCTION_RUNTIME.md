@@ -113,6 +113,7 @@ local or alternate database unless Toni explicitly requests it.
 MIGRATION_SYSTEM=Prisma ORM
 MIGRATION_STRATEGY=PRISMA_MIGRATE
 MIGRATION_DIRECTORY=./prisma
+MIGRATION_GATE_ADOPTED=false
 MIGRATION_RUNNER=npx prisma migrate deploy
 
 All schema migrations apply strictly against the designated production database.
@@ -181,4 +182,5 @@ PROMOTION_POLICY=Default development-only operation; no automatic promotion. Exp
 
 ANCLORA_AOS_AUTHORITY=anclora-governance
 Canonical rules: [AOS Adoption Standard](../../anclora-governance/standards/AOS_ADOPTION_STANDARD.md). Repository-specific facts remain in this repository's `.anclora/` contracts.
+
 <!-- ANCLORA-AOS:END -->

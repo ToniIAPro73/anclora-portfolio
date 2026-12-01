@@ -51,7 +51,6 @@ Declaración de adopción AOS para `anclora-portfolio`.
 - CAVEMAN_OVERRIDE_MODEL_ADOPTED=true
 
 - AUTHORITY=anclora-governance
-- WORKSPACE_POLICY_STATUS=DEPRECATED_COMPATIBILITY_PROJECTION (ANCLORA_WORKSPACE_AGENT_POLICY.md; not an authority)
 
 ## Historial de adopción
 
@@ -65,4 +64,5 @@ Declaración de adopción AOS para `anclora-portfolio`.
 
 ANCLORA_AOS_AUTHORITY=anclora-governance
 Canonical rules: [AOS Adoption Standard](../../anclora-governance/standards/AOS_ADOPTION_STANDARD.md). Repository-specific facts remain in this repository's `.anclora/` contracts.
+
 <!-- ANCLORA-AOS:END -->
